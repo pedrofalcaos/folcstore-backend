@@ -1,0 +1,2 @@
+ERROR:  new row for relation "produtos" violates check constraint "ck_produtos_preco"
+DETAIL:  Failing row contains (1011, Teste erro CHECK, Preco invalido, 1, -10.00, 201).

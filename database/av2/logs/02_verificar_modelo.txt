@@ -1,0 +1,2 @@
+DO
+NOTICE:  OK: 9 tabelas validadas, generalizacao em usuarios aplicada e sem FK redundante em pedidos.

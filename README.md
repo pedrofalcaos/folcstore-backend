@@ -1,5 +1,8 @@
 # FolcStore Backend
 
+> **AV2 Banco de Dados — modelos entregues (08/10/2026):** O diretório `database/av2/` agora contém um modelo acadêmico PostgreSQL de **8 tabelas**, ajustado aos PDFs `Conceptual model - BRMW.pdf` e `Logic model - BRMW.pdf`. Consulte [`database/av2/README_PI4-242.md`](database/av2/README_PI4-242.md) e [`database/av2/README_PI4-244.md`](database/av2/README_PI4-244.md). **Não está integrado ao Prisma/Express abaixo**, que utiliza modelo próprio. Não aplique migrações Prisma ao banco da AV2.
+
+
 ## Cache do catálogo
 
 A listagem de produtos tem cache Redis opcional, com invalidação após alterações

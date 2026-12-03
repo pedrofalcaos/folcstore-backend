@@ -1,0 +1,71 @@
+erDiagram
+    COMPRADORES ||--o{ ENDERECOS : possui
+    COMPRADORES ||--o{ PEDIDOS : realiza
+    ARTESAOS ||--o{ PRODUTOS : cria
+    ARTESAOS ||--o{ PEDIDOS : recebe
+    PEDIDOS ||--o{ ITENS_VENDIDOS : contem
+    PRODUTOS ||--o{ ITENS_VENDIDOS : aparece_em
+    PEDIDOS ||--o| AVALIACOES : recebe
+
+    COMPRADORES {
+        int id PK
+        varchar nome
+        varchar email UK
+        varchar senha
+    }
+    ARTESAOS {
+        int id PK
+        varchar nome
+        varchar email UK
+        varchar senha
+        text biografia
+    }
+    ADMINISTRADORES {
+        int id PK
+        varchar nome
+        varchar email UK
+        varchar senha
+    }
+    ENDERECOS {
+        int id_comprador PK,FK
+        int numerador PK
+        varchar bairro
+        int numero
+        varchar rua
+        varchar cidade
+        varchar complemento
+        varchar cep
+    }
+    PRODUTOS {
+        int id PK
+        int id_artesao FK
+        varchar nome
+        int estoque
+        text descricao
+        numeric preco
+    }
+    PEDIDOS {
+        int id PK
+        int id_artesao FK
+        int id_comprador FK
+        timestamptz data
+        int status
+        numeric valor_total
+        varchar complemento
+        int numero
+        varchar rua
+        varchar bairro
+        varchar cep
+        varchar cidade
+    }
+    ITENS_VENDIDOS {
+        int id_pedido PK,FK
+        int id_produto PK,FK
+        int quantidade
+        numeric valor_unitario
+    }
+    AVALIACOES {
+        int id_pedido PK,FK
+        int nota
+        text texto_avaliacao
+    }
