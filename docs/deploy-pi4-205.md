@@ -18,7 +18,6 @@ O build gera o cliente Prisma para PostgreSQL. A inicialização aplica as migra
 | `DATABASE_URL_UNPOOLED` | URL direta do Neon |
 | `JWT_SECRET` | Chave exclusiva com pelo menos 32 caracteres |
 | `FRONTEND_URL` | `https://folcstore-frontend.vercel.app` |
-| `RECOMMENDER_URL` | URL do recomendador Python, se publicado |
 
 As duas URLs do Neon estão no arquivo local ignorado pelo Git `.env.neon`. Cadastre as variáveis privadas no painel do Render. O Render fornece `PORT`. Use uma chave aleatória para JWT, por exemplo com `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`.
 
@@ -33,4 +32,4 @@ Para mudanças futuras no modelo, atualize os dois schemas Prisma e versione uma
 3. Abra o frontend publicado, confira o catálogo e faça uma compra simulada com uma conta de teste.
 4. Após reiniciar a API, consulte o histórico para confirmar a persistência do pedido.
 
-O painel administrativo e as avaliações ainda têm chamadas à API legada, configurada por `NEXT_PUBLIC_API_URL`. A validação acima cobre o fluxo de cliente pelo backend Express.
+O frontend usa só o backend Express: painel administrativo, envio, recebimento e avaliações também passam por ele. A variável `NEXT_PUBLIC_API_URL` do json-server não é mais necessária. Depois da compra, confira também a declaração de postagem (conta de artesão), a confirmação de recebimento e a avaliação (conta de comprador).
