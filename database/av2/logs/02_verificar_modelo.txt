@@ -1,0 +1,10 @@
+NOTICE:  OK: 8 tabelas do modelo BRMW encontradas.
+DO
+ tipo | quantidade 
+------+------------
+ c    |         28
+ f    |          8
+ p    |          8
+ u    |          4
+(4 rows)
+

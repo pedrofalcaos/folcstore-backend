@@ -1,0 +1,5 @@
+BEGIN
+NOTICE:  OK teste 1: CHECK bloqueou produto com preco negativo.
+DO
+ROLLBACK
+NOTICE:  OK teste 2: FOREIGN KEY bloqueou artesao inexistente.
