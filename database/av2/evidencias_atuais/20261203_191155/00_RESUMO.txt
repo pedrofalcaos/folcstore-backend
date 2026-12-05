@@ -1,0 +1,24 @@
+FOLCSTORE AV2 - EVIDENCIAS DE EXECUCAO REAL NO POSTGRESQL 17
+Gerado em: 2026-12-03 19:11:57 -03:00
+Banco isolado: folcstore_av2_entregue_evidencias
+DDL e seed executados nesta base NOVA; bancos anteriores preservados.
+Os testes negativos controlados usam ROLLBACK.
+
+OK - ddl.sql - exit code 0 - encontrou 'COMMIT'
+OK - verificar_modelo.sql - exit code 0 - encontrou 'OK: 8 tabelas'
+OK - seed_dml.sql - exit code 0 - encontrou 'COMMIT'
+OK - verificar_povoamento.sql - exit code 0 - encontrou 'OK: 42 registros'
+OK - testes_integridade.sql - exit code 0 - encontrou 'ROLLBACK'
+OK - testes_povoamento.sql - exit code 0 - encontrou 'ROLLBACK'
+
+Verificacao extra: contagem de linhas no seed deve ser 42, com >=3 por tabela.
+Os logs antigos em database/av2/logs/ NAO foram sobrescritos.
+NENHUM dado foi inserido no banco original folcstore.
+
+Hashes SHA256 dos scripts usados:
+ddl.sql : 0F35A10F07002193A6584F0A5CC0BF2072851F60C10ED969CF060D5A5D092AF5
+verificar_modelo.sql : 775E98BE20EC554CB44CCD6DE1A10E93BD97655EDC6A723FDDB29BD6F4B8EAFF
+seed_dml.sql : 7A0CCCF6BBA4C732962CCD89979AEF88B00ADFD6A307E8B6067FFEE7FDA0CC9B
+verificar_povoamento.sql : 1D5CD1F36D0B39CBA006586195D12DDBD9E7C87D9844C9AFC9BD8BF804090FB4
+testes_integridade.sql : 2A1F73CC88B375BB1D12B5A01251DDA740984A1C1C843565E243F01FC3BB43F6
+testes_povoamento.sql : 981DD5A7D4C2DB7D5A3C00AD64970E9632195902554D1F6E30BE5078980BE545

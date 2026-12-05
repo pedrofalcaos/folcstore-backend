@@ -1,0 +1,18 @@
+﻿docker : psql:/tmp/pi4244_verificar_modelo.sql:76: NOTICE:  OK: 9 tabelas, 9 PKs, 9 FKs, 3 
+UNIQUEs, endereco composto, identificador proprio de item e especializacoes.
+At line:16 char:5
++     docker compose --env-file .env.postgres -f compose.postgres.yaml  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (psql:/tmp/pi424...specializacoes.:String) [], Remot 
+   eException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+DO
+ tipo | quantidade 
+------+------------
+ c    |         22
+ f    |          9
+ p    |          9
+ u    |          3
+(4 rows)
+

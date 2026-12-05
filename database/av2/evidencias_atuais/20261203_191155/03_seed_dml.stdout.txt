@@ -1,0 +1,37 @@
+BEGIN
+SET
+DO
+INSERT 0 4
+INSERT 0 4
+INSERT 0 4
+INSERT 0 3
+INSERT 0 9
+INSERT 0 6
+INSERT 0 9
+INSERT 0 3
+ setval 
+--------
+    104
+(1 row)
+
+ setval 
+--------
+    204
+(1 row)
+
+ setval 
+--------
+    303
+(1 row)
+
+ setval 
+--------
+   1009
+(1 row)
+
+ setval 
+--------
+   1306
+(1 row)
+
+COMMIT

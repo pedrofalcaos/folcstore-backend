@@ -1,0 +1,4 @@
+psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: ck_pedidos_status impediu status invalido.
+psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: ck_itens_vendidos_quantidade impediu quantidade zero.
+psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: uq_usuarios_email impediu email duplicado.
+psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: Usuario 201 possui os papeis comprador e artesao.

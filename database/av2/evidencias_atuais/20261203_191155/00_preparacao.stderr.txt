@@ -1,0 +1,16 @@
+ folcstore-pi4-bd-postgres-1 Copying database/av2/ddl.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_ddl.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/ddl.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_ddl.sql
+ folcstore-pi4-bd-postgres-1 Copying database/av2/seed_dml.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_seed_dml.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/seed_dml.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_seed_dml.sql
+ folcstore-pi4-bd-postgres-1 Copying database/av2/verificar_modelo.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_verificar_modelo.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/verificar_modelo.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_verificar_modelo.sql
+ folcstore-pi4-bd-postgres-1 Copying database/av2/verificar_povoamento.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_verificar_povoamento.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/verificar_povoamento.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_verificar_povoamento.sql
+ folcstore-pi4-bd-postgres-1 Copying database/av2/testes_integridade.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_testes_integridade.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/testes_integridade.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_testes_integridade.sql
+ folcstore-pi4-bd-postgres-1 Copying database/av2/testes_povoamento.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_testes_povoamento.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/testes_povoamento.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_testes_povoamento.sql
+ folcstore-pi4-bd-postgres-1 Copying database/av2/erro_check_visivel.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_erro_check_visivel.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/erro_check_visivel.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_erro_check_visivel.sql
+ folcstore-pi4-bd-postgres-1 Copying database/av2/erro_fk_visivel.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_erro_fk_visivel.sql
+ folcstore-pi4-bd-postgres-1 Copied database/av2/erro_fk_visivel.sql to folcstore-pi4-bd-postgres-1:/tmp/pi4244_erro_fk_visivel.sql

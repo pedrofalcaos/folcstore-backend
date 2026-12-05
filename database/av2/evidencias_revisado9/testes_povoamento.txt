@@ -1,0 +1,18 @@
+﻿BEGIN
+docker : psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: ck_pedidos_status impediu 
+status invalido.
+At line:16 char:5
++     docker compose --env-file .env.postgres -f compose.postgres.yaml  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (psql:/tmp/pi424...tatus invalido.:String) [], Remot 
+   eException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: ck_itens_vendidos_quantidade impediu 
+quantidade zero.
+psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: uq_usuarios_email impediu email 
+duplicado.
+psql:/tmp/pi4244_testes_povoamento.sql:39: NOTICE:  OK: Usuario 201 possui os papeis comprador e 
+artesao.
+DO
+ROLLBACK

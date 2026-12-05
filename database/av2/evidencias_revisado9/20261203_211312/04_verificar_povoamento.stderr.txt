@@ -1,0 +1,1 @@
+psql:/tmp/pi4244_verificar_povoamento.sql:51: NOTICE:  OK: 54 registros, 9 tabelas; pedidos com itens, valores corretos e Usuario 201 comprador e artesao.

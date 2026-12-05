@@ -1,0 +1,9 @@
+DO
+ tipo | quantidade 
+------+------------
+ c    |         30
+ f    |          7
+ p    |          8
+ u    |          3
+(4 rows)
+

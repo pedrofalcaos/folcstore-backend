@@ -1,0 +1,2 @@
+ERROR:  new row for relation "produtos" violates check constraint "ck_produtos_preco"
+DETAIL:  Failing row contains (1019, Teste invalido: preco negativo, Exemplo academico de CHECK, null, Ceramica, Pernambuco, Decoracao, LOTE, -10.00, 1, null, null, RASCUNHO, 2026-12-03 14:02:30.966057+00, 201).

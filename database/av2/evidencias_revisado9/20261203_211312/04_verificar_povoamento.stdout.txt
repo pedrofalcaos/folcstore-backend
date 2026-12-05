@@ -1,0 +1,27 @@
+     tabela      | quantidade 
+-----------------+------------
+ administradores |          3
+ artesaos        |          4
+ avaliacoes      |          3
+ compradores     |          5
+ enderecos       |          4
+ itens_vendidos  |          9
+ pedidos         |          6
+ produtos        |          9
+ usuarios        |         11
+(9 rows)
+
+DO
+ pedido |           comprador            |           produto            |           artesao            | quantidade | valor_unitario | subtotal 
+--------+--------------------------------+------------------------------+------------------------------+------------+----------------+----------
+   1301 | Pessoa Ficticia Compradora 101 | Vaso de barro pintado        | Atelie Barro Inventado       |          1 |          89.90 |    89.90
+   1301 | Pessoa Ficticia Compradora 101 | Moringa de barro decorativa  | Atelie Barro Inventado       |          1 |         149.90 |   149.90
+   1302 | Pessoa Ficticia Comprador 102  | Bolsa de palha trancada      | Oficina Trama Ficticia       |          2 |          68.00 |   136.00
+   1302 | Pessoa Ficticia Comprador 102  | Porta-copos de palha         | Oficina Trama Ficticia       |          2 |          30.00 |    60.00
+   1303 | Pessoa Ficticia Comprador 103  | Tapete de tear manual        | Tear do Horizonte Imaginario |          1 |         129.00 |   129.00
+   1304 | Pessoa Ficticia Compradora 101 | Colar de sementes            | Oficina Semente do Sertao    |          1 |          45.00 |    45.00
+   1304 | Pessoa Ficticia Compradora 101 | Brincos de madeira entalhada | Oficina Semente do Sertao    |          1 |          55.00 |    55.00
+   1305 | Pessoa Ficticia Comprador 102  | Prato decorativo de argila   | Atelie Barro Inventado       |          1 |          68.50 |    68.50
+   1306 | Pessoa Ficticia Comprador 103  | Colar de sementes            | Oficina Semente do Sertao    |          1 |          45.00 |    45.00
+(9 rows)
+

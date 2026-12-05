@@ -1,0 +1,18 @@
+SCRIPT: verificar_modelo.sql
+BANCO: folcstore_av2_entregue_evidencias
+COMANDO: docker compose --env-file .env.postgres -f compose.postgres.yaml exec -T postgres psql -U folcstore -d folcstore_av2_entregue_evidencias -v ON_ERROR_STOP=1 -f /tmp/pi4244_verificar_modelo.sql
+EXIT CODE: 0
+
+--- STDOUT ---
+DO
+ tipo | quantidade 
+------+------------
+ c    |         30
+ f    |          7
+ p    |          8
+ u    |          3
+(4 rows)
+
+
+--- STDERR (inclui NOTICEs) ---
+psql:/tmp/pi4244_verificar_modelo.sql:77: NOTICE:  OK: 8 tabelas, PK composta Endereco e ItensVendidos, PK/FK Avaliacao, 7 FKs e status INTEGER.

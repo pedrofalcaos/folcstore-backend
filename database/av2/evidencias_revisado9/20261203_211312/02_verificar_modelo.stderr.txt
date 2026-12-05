@@ -1,0 +1,1 @@
+psql:/tmp/pi4244_verificar_modelo.sql:76: NOTICE:  OK: 9 tabelas, 9 PKs, 9 FKs, 3 UNIQUEs, endereco composto, identificador proprio de item e especializacoes.

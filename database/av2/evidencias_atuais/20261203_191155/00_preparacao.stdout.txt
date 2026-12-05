@@ -1,0 +1,6 @@
+Criando banco isolado folcstore_av2_entregue_evidencias (sem tabelas)...
+CREATE DATABASE
+
+SUCESSO: folcstore_av2_entregue_evidencias esta VAZIO e os scripts foram copiados para o conteiner.
+O banco original folcstore (e o modelo antigo de 13 tabelas) nao foi modificado.
+No video, execute o DDL e o seed com -d folcstore_av2_entregue_evidencias, conforme README_PI4-244.md.

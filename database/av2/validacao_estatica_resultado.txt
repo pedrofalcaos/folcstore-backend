@@ -1,0 +1,6 @@
+VALIDACAO ESTATICA PASSOU - MODELO REVISTO 9 TABELAS
+Tabelas: 9 / Registros: 54
+PK: 9 / FK: 9 / CHECK: 22 / UNIQUE: 3
+Contagem por tabela: {'administradores': 3, 'artesaos': 4, 'avaliacoes': 3, 'compradores': 5, 'enderecos': 4, 'itens_vendidos': 9, 'pedidos': 6, 'produtos': 9, 'usuarios': 11}
+PKs, FKs do seed, valores dos pedidos e sobreposicao Usuario 201: OK
+AVISO: NAO substitui os testes reais no PostgreSQL 17.

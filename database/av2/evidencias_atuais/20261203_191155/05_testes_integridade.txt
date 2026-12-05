@@ -1,0 +1,15 @@
+SCRIPT: testes_integridade.sql
+BANCO: folcstore_av2_entregue_evidencias
+COMANDO: docker compose --env-file .env.postgres -f compose.postgres.yaml exec -T postgres psql -U folcstore -d folcstore_av2_entregue_evidencias -v ON_ERROR_STOP=1 -f /tmp/pi4244_testes_integridade.sql
+EXIT CODE: 0
+
+--- STDOUT ---
+BEGIN
+DO
+ROLLBACK
+
+--- STDERR (inclui NOTICEs) ---
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: ck_produtos_preco rejeitou preco negativo.
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: fk_itens_vendidos_produtos rejeitou produto inexistente.
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: pk_avaliacoes rejeitou segunda avaliacao.
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: pk_enderecos rejeitou duplicacao (101,1).

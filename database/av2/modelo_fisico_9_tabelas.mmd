@@ -1,0 +1,61 @@
+erDiagram
+    USUARIOS ||--o| COMPRADORES : especializa
+    USUARIOS ||--o| ARTESAOS : especializa
+    USUARIOS ||--o| ADMINISTRADORES : especializa
+    COMPRADORES ||--o{ ENDERECOS : possui
+    COMPRADORES ||--o{ PEDIDOS : realiza
+    ARTESAOS ||--o{ PRODUTOS : produz
+    PEDIDOS ||--o{ ITENS_VENDIDOS : contem
+    PRODUTOS ||--o{ ITENS_VENDIDOS : referencia
+    PEDIDOS ||--o| AVALIACOES : recebe
+    USUARIOS { int id PK
+       varchar nome
+       varchar email UK
+       varchar senha
+    }
+    COMPRADORES { int id_usuario PK,FK }
+    ARTESAOS { int id_usuario PK,FK
+       text biografia
+    }
+    ADMINISTRADORES { int id_usuario PK,FK }
+    ENDERECOS { int id_comprador PK,FK
+       int numerador PK
+       varchar rua
+       int numero
+       varchar bairro
+       varchar cidade
+       varchar cep
+       varchar complemento
+    }
+    PRODUTOS { int id PK
+       int id_artesao FK
+       varchar nome
+       text descricao
+       int estoque
+       numeric preco
+    }
+    PEDIDOS { int id PK
+       int id_comprador FK
+       timestamp data
+       varchar status
+       numeric valor_total
+       varchar rua
+       int numero
+       varchar bairro
+       varchar cidade
+       varchar cep
+       varchar complemento
+    }
+    ITENS_VENDIDOS { int id_item_vendido PK
+       int id_pedido FK
+       int id_produto FK
+       int quantidade
+       numeric valor_unitario
+    }
+    AVALIACOES { int id PK
+       int id_pedido FK
+       int nota
+       text texto_avaliacao
+    }
+
+Observação: cardinalidades da especialização no gráfico resumido não implicam exclusividade de papéis. Usuários podem pertencer simultaneamente a `compradores` e `artesaos`. O PNG exportado do DBeaver é a evidência gráfica principal.

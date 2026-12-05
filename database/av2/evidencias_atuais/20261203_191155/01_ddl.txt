@@ -1,0 +1,23 @@
+SCRIPT: ddl.sql
+BANCO: folcstore_av2_entregue_evidencias
+COMANDO: docker compose --env-file .env.postgres -f compose.postgres.yaml exec -T postgres psql -U folcstore -d folcstore_av2_entregue_evidencias -v ON_ERROR_STOP=1 -f /tmp/pi4244_ddl.sql
+EXIT CODE: 0
+
+--- STDOUT ---
+BEGIN
+DO
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+COMMIT
+
+--- STDERR (inclui NOTICEs) ---

@@ -1,0 +1,9 @@
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: compradores tem 4 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: enderecos tem 4 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: artesaos tem 4 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: administradores tem 3 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: produtos tem 9 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: pedidos tem 6 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: itens_vendidos tem 9 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: avaliacoes tem 3 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: 42 registros; todos os pedidos tem itens, totais conferem, artesao correto e avaliacoes unicas.

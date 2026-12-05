@@ -1,0 +1,4 @@
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: ck_produtos_preco rejeitou preco negativo.
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: fk_itens_vendidos_produtos rejeitou produto inexistente.
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: pk_avaliacoes rejeitou segunda avaliacao.
+psql:/tmp/pi4244_testes_integridade.sql:55: NOTICE:  OK: pk_enderecos rejeitou duplicacao (101,1).

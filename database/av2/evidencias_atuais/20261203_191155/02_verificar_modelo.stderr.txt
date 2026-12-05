@@ -1,0 +1,1 @@
+psql:/tmp/pi4244_verificar_modelo.sql:77: NOTICE:  OK: 8 tabelas, PK composta Endereco e ItensVendidos, PK/FK Avaliacao, 7 FKs e status INTEGER.

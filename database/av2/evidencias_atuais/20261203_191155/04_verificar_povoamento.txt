@@ -1,0 +1,43 @@
+SCRIPT: verificar_povoamento.sql
+BANCO: folcstore_av2_entregue_evidencias
+COMANDO: docker compose --env-file .env.postgres -f compose.postgres.yaml exec -T postgres psql -U folcstore -d folcstore_av2_entregue_evidencias -v ON_ERROR_STOP=1 -f /tmp/pi4244_verificar_povoamento.sql
+EXIT CODE: 0
+
+--- STDOUT ---
+     tabela      | quantidade 
+-----------------+------------
+ administradores |          3
+ artesaos        |          4
+ avaliacoes      |          3
+ compradores     |          4
+ enderecos       |          4
+ itens_vendidos  |          9
+ pedidos         |          6
+ produtos        |          9
+(8 rows)
+
+DO
+ pedido |           comprador            |           artesao            |           produto            | quantidade | valor_unitario | subtotal | status_codigo 
+--------+--------------------------------+------------------------------+------------------------------+------------+----------------+----------+---------------
+   1301 | Pessoa Ficticia Compradora 101 | Atelie Barro Inventado       | Vaso de barro pintado        |          1 |          89.90 |    89.90 |             4
+   1301 | Pessoa Ficticia Compradora 101 | Atelie Barro Inventado       | Moringa de barro decorativa  |          1 |         149.90 |   149.90 |             4
+   1302 | Pessoa Ficticia Comprador 102  | Oficina Trama Ficticia       | Bolsa de palha trancada      |          2 |          68.50 |   137.00 |             3
+   1302 | Pessoa Ficticia Comprador 102  | Oficina Trama Ficticia       | Porta-copos de palha         |          2 |          30.00 |    60.00 |             3
+   1303 | Pessoa Ficticia Comprador 103  | Tear do Horizonte Imaginario | Tapete de tear manual        |          1 |         129.00 |   129.00 |             1
+   1304 | Pessoa Ficticia Compradora 101 | Oficina Semente do Sertao    | Colar de sementes            |          1 |          45.00 |    45.00 |             2
+   1304 | Pessoa Ficticia Compradora 101 | Oficina Semente do Sertao    | Brincos de madeira entalhada |          1 |          55.00 |    55.00 |             2
+   1305 | Pessoa Ficticia Comprador 102  | Atelie Barro Inventado       | Prato decorativo de argila   |          1 |          68.50 |    68.50 |             0
+   1306 | Pessoa Ficticia Comprador 103  | Oficina Semente do Sertao    | Colar de sementes            |          1 |          45.00 |    45.00 |             5
+(9 rows)
+
+
+--- STDERR (inclui NOTICEs) ---
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: compradores tem 4 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: enderecos tem 4 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: artesaos tem 4 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: administradores tem 3 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: produtos tem 9 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: pedidos tem 6 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: itens_vendidos tem 9 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: avaliacoes tem 3 registros.
+psql:/tmp/pi4244_verificar_povoamento.sql:83: NOTICE:  OK: 42 registros; todos os pedidos tem itens, totais conferem, artesao correto e avaliacoes unicas.

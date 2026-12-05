@@ -1,0 +1,20 @@
+﻿BEGIN
+docker : psql:/tmp/pi4244_testes_integridade.sql:51: NOTICE:  OK: ck_produtos_preco rejeitou 
+preco negativo.
+At line:16 char:5
++     docker compose --env-file .env.postgres -f compose.postgres.yaml  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (psql:/tmp/pi424...preco negativo.:String) [], Remot 
+   eException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+psql:/tmp/pi4244_testes_integridade.sql:51: NOTICE:  OK: fk_itens_vendidos_produtos rejeitou 
+produto inexistente.
+psql:/tmp/pi4244_testes_integridade.sql:51: NOTICE:  OK: uq_avaliacoes_pedido impediu segunda 
+avaliacao.
+psql:/tmp/pi4244_testes_integridade.sql:51: NOTICE:  OK: pk_enderecos impediu 
+(id_comprador,numerador) duplicado.
+DO
+psql:/tmp/pi4244_testes_integridade.sql:51: NOTICE:  OK: uq_itens_vendidos_pedido_produto 
+rejeitou par duplicado.
+ROLLBACK

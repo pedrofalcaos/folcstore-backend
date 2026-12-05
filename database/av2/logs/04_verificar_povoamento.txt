@@ -1,0 +1,15 @@
+     tabela      | quantidade 
+-----------------+------------
+ administradores |          3
+ artesaos        |          4
+ avaliacoes      |          3
+ compradores     |          4
+ enderecos       |          4
+ itens_vendidos  |          9
+ pedidos         |          6
+ produtos        |          9
+ usuarios        |         11
+(9 rows)
+
+DO
+NOTICE:  OK: todas as 9 tabelas possuem >= 3 registros e totais dos pedidos conferem.

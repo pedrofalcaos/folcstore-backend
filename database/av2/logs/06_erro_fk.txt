@@ -1,0 +1,2 @@
+ERROR:  insert or update on table "produtos" violates foreign key constraint "fk_produtos_artesaos"
+DETAIL:  Key (id_artesao)=(999999) is not present in table "artesaos".

@@ -1,0 +1,4 @@
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: ck_pedidos_status impediu status 99.
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: ck_itens_vendidos_quantidade impediu quantidade 0.
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: uq_compradores_email impediu duplicacao.
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: pk_enderecos impediu o par duplicado.

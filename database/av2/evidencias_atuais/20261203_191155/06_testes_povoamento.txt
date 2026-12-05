@@ -1,0 +1,15 @@
+SCRIPT: testes_povoamento.sql
+BANCO: folcstore_av2_entregue_evidencias
+COMANDO: docker compose --env-file .env.postgres -f compose.postgres.yaml exec -T postgres psql -U folcstore -d folcstore_av2_entregue_evidencias -v ON_ERROR_STOP=1 -f /tmp/pi4244_testes_povoamento.sql
+EXIT CODE: 0
+
+--- STDOUT ---
+BEGIN
+DO
+ROLLBACK
+
+--- STDERR (inclui NOTICEs) ---
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: ck_pedidos_status impediu status 99.
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: ck_itens_vendidos_quantidade impediu quantidade 0.
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: uq_compradores_email impediu duplicacao.
+psql:/tmp/pi4244_testes_povoamento.sql:61: NOTICE:  OK: pk_enderecos impediu o par duplicado.
